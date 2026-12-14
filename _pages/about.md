@@ -24,7 +24,8 @@ My current research interests are in dialogue systems and natural language under
 
 Lastest News
 ======
-
+ 
+> - ### Dec 2026 With great pleasure I can announce that my students Angela Bellante, Vittoria Tomasseti, Sara Marinecci and Golbarg Golmohammadian have just graduated just Master program _Analisi e modellazione dei dati e dei processi: metodi e modelli_ at UnitelmaSapienza<img src="images/unitelma.png" alt="UnitelmaSapienza" width="25"> on *Analisi e modellazione dei dati e dei processi*.🎉
 >
 > - ### Sep 2026 With great pleasure I can announce that my students Chiara Gaborin, Stella Iacobellis, Andrea Menconi, Vito Pisino and Eleonora Rossi have just graduated just Master program _Analisi e modellazione dei dati e dei processi: metodi e modelli_ at UnitelmaSapienza<img src="images/unitelma.png" alt="UnitelmaSapienza" width="25"> on *Analisi e modellazione dei dati e dei processi*.🎉
 >
