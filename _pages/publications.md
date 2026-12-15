@@ -10,7 +10,7 @@ You can also find the full list of articles on [my Google Scholar profile](https
 
 Selected Publications
 ======
-* [AraDynFact: Dynamic Evaluation of Factual Knowledge in Arabic)](https://aclanthology.org/2026.emnlp-industry.223/) *Ignacio Iacobacci*, Faroq AL-Tam, Zhaozhi Qian, Muhammad AL-Qurishi, at the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026): Industry Track.
+* [AraDynFact: Dynamic Evaluation of Factual Knowledge in Arabic)](https://aclanthology.org/2026.emnlp-industry.223/) **Ignacio Iacobacci**, Faroq AL-Tam, Zhaozhi Qian, Muhammad AL-Qurishi, at the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026): Industry Track.
 
 * [CamelEval: Advancing Benchmarks for Arabic Language Models in Generative Tasks](https://ieeexplore.ieee.org/document/11305029) Zhaozhi Qian, Faroq AL-Tam, Muhammad AL-Qurishi, *Ignacio Iacobacci*, Abdulmalik Aldawsari and Riad Souissi, IEEE Access, volume 13, pp. 216038-216052, 2025.
 
